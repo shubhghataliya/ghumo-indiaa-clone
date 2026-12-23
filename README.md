@@ -2,6 +2,9 @@
 
 A responsive, animated frontend for a travel agency. It recreates the design, layout, navigation and user experience of [ghumoindiaa.com](https://ghumoindiaa.com/), with extra polish and working interactions. Everything runs in the browser. It uses local dummy data and has no backend.
 
+**🔗 Live demo:** https://ghumo-indiaa-clone.vercel.app
+**📦 Repository:** https://github.com/shubhghataliya/ghumo-indiaa-clone
+
 ![Home – desktop](screenshots/desktop/home.png)
 
 ---
